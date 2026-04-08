@@ -1,0 +1,24 @@
+.navbar-brand{
+  text-decoration-line:underline;
+  
+}
+img.slide{
+  height: 675px;
+}
+.btn:hover{
+  transform: scale(1.05); 
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+@media (max-width : 390px){
+  img.slide{
+    height: 340px;
+  }
+}
+@media (max-width : 840px){
+  img.slide{
+    height: 70%;
+  }
+}
+
+
